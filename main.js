@@ -59,11 +59,18 @@ if (hamburger && mobileNav) {
 
 
 (function highlightActiveNav() {
-    const page = window.location.pathname.split('/').pop() || 'index.html';
+    // Normalises '/games', '/games.html' and 'games.html' to the same key so the
+    // active link is found whether or not the host serves extensionless URLs.
+    const norm = value => (value || '')
+        .split('?')[0]
+        .split('#')[0]
+        .replace(/\.html$/, '')
+        .replace(/\/+$/, '')
+        .replace(/^\//, '') || 'index';
+
+    const page = norm(window.location.pathname);
     document.querySelectorAll('.nav-link').forEach(link => {
-        const href = link.getAttribute('href') || '';
-        const isActive = href === page || (page === '' && href === 'index.html');
-        link.classList.toggle('active', isActive);
+        link.classList.toggle('active', norm(link.getAttribute('href')) === page);
     });
 })();
 

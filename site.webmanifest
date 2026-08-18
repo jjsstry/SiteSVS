@@ -1,11 +1,11 @@
 {
   "name": "Screen VR Studios",
   "short_name": "ScreenVR",
-  "description": "VR game developers based in England, UK. Creators of Fear Massive and Marmo.",
+  "description": "VR game developers based in England, UK. Creators of Flunklug, Fear Massive and Marmo.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#0c0c0c",
-  "theme_color": "#b91c1c",
+  "background_color": "#0f1113",
+  "theme_color": "#35c6f4",
   "icons": [
     {
       "src": "/logo.png",
