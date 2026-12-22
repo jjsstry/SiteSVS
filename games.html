@@ -1,254 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Games - Screen VR Studios</title>
-    <meta name="description" content="Explore VR games by Screen VR Studios including Flunklug, Fear Massive and Marmo - available on Meta Quest.">
-    <meta property="og:title" content="Games - Screen VR Studios">
-    <meta property="og:description" content="Explore VR games by Screen VR Studios including Flunklug, Fear Massive and Marmo - available on Meta Quest.">
-    <meta property="og:image" content="https://screenvrstudios.com/logo.png">
-    <meta property="og:url" content="https://screenvrstudios.com/games.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Games | Screen VR Studios</title>
+    <meta name="description" content="Flunklug, Fear Massive and Marmo: arm-swing VR games from Screen VR Studios, available on Meta Quest 2, 3 and 3S.">
+    <link rel="canonical" href="https://screenvrstudios.com/games">
+    <meta property="og:title" content="Games | Screen VR Studios">
+    <meta property="og:description" content="Flunklug, Fear Massive and Marmo: arm-swing VR games from Screen VR Studios, available on Meta Quest 2, 3 and 3S.">
+    <meta property="og:image" content="https://screenvrstudios.com/images/Flunklug.jpg">
+    <meta property="og:url" content="https://screenvrstudios.com/games">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/x-icon" href="/images/SVS.ico">
     <link rel="apple-touch-icon" href="/logo.png">
     <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#35c6f4">
+    <meta name="theme-color" content="#1b1f26">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-    <link rel="preload" as="image" href="images/MarmoShot1Blurred.png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="/styles.css">
 </head>
-<body class="preloading">
+<body>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <div id="preloader">
-        <img src="logo.png" alt="Screen VR Studios" class="preloader-logo">
-        <div class="preloader-spinner"></div>
-    </div>
-
-    <header class="site-header" id="site-header">
-        <div class="header-inner container">
-            <a href="/" class="brand">
-                <img src="logo.png" alt="Screen VR Studios Logo" class="brand-logo">
-                <span class="brand-name">SCREEN VR STUDIOS</span>
-            </a>
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="/" class="nav-link">Home</a></li>
-                    <li><a href="/games" class="nav-link">Games</a></li>
-                    <li><a href="/flunklug" class="nav-link">Flunklug</a></li>
-                    <li><a href="/about" class="nav-link">About Us</a></li>
-                    <li><a href="/contact" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
-            <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="/"><img src="/images/logo-160.png" alt="" width="40" height="40"><span>Screen VR Studios</span></a>
+            <nav aria-label="Main"><ul class="nav">
+                <li><a href="/games" aria-current="page">Games</a></li>
+                <li><a href="/flunklug">Flunklug</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul></nav>
         </div>
-        <nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
-            <ul>
-                <li><a href="/" class="nav-link">Home</a></li>
-                <li><a href="/games" class="nav-link">Games</a></li>
-                <li><a href="/flunklug" class="nav-link">Flunklug</a></li>
-                <li><a href="/about" class="nav-link">About Us</a></li>
-                <li><a href="/contact" class="nav-link">Contact</a></li>
-            </ul>
-        </nav>
     </header>
 
-    <main>
-
-        <section class="page-hero" style="--hero-bg: url('images/MarmoShot1Blurred.png')">
-            <div class="hero-overlay"></div>
-            <div class="page-hero-content container">
-                <h1>Our Games</h1>
-                <p>- Explore the worlds we've built</p>
+    <main id="main">
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Our games</h1>
+                <p>Every Screen VR game uses arm-swing movement: you run, climb and jump by swinging your arms. All three are on Meta Quest 2, 3 and 3S.</p>
             </div>
         </section>
 
         <section class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-label">Spotlight</span>
-                    <h2 class="section-title">Featured Game</h2>
-                </div>
-                <div class="featured-game reveal">
-                    <div class="featured-game-img" style="--featured-img: url('images/Flunklug.webp')">
-                        <div class="featured-game-overlay"></div>
-                        <div class="featured-game-info">
-                            <span class="status-badge status-live">Out Now</span>
-                            <h2>FLUNKLUG</h2>
-                            <p>A multiplayer co-op VR horror heist. Break into facilities, caverns and worse with friends, grab everything of value you can carry, and get out before the creatures catch you first. Every escape pays for the next - haul scraps back out and sell them, unlock new gadgets and weapons, and gear up to push deeper than the run before.</p>
-                            <div class="featured-game-meta">
-                                <span>2026</span>
-                                <span>Quest 2 - Quest 3 - Quest 3S</span>
-                                <span>Co-op Horror</span>
-                            </div>
-                            <div class="featured-game-btns">
-                                <a href="/flunklug" class="btn btn-primary">Learn More</a>
-                                <a href="https://www.meta.com/en-gb/experiences/flunklug/996016406703860/" class="btn btn-outline">Meta Quest Store</a>
-                            </div>
-                        </div>
+            <div class="wrap games">
+            <article class="game flunklug">
+                <figure class="game-art">
+                    <img src="/images/Flunklug.webp" alt="Flunklug key art: two creatures behind the Flunklug logo in a concrete facility" width="1280" height="720" loading="lazy">
+                    <span class="tag">Free to play</span>
+                </figure>
+                <div>
+                    <h2>Flunklug</h2>
+                    <p>Break into facilities, caverns and worse with friends, grab everything of value you can carry, and get out before the creatures catch you first.</p>
+                    <p>The world is fully physics-driven: everything reacts, breaks and gets in the way while monsters chase you through the dark. Sell what you haul out to unlock new gadgets and weapons.</p>
+                    <p class="game-meta">Free co-op horror heist for up to 15 players on Quest 2, 3, 3S and Pro. Released August 2026. Ranked the 15th most anticipated Meta game in the world before launch.</p>
+                    <div class="btns">
+                        <a class="btn btn-solid" href="https://www.meta.com/en-gb/experiences/flunklug/996016406703860/">Get it on Meta Quest</a>
+                        <a class="btn" href="/flunklug">About Flunklug</a>
+                        <a class="btn" href="https://flunklug.com">flunklug.com</a>
                     </div>
                 </div>
-                <div class="section-cta">
-                    <span class="accolade accolade-lg">
-                        <span class="accolade-rank">#15</span>
-                        Most anticipated Meta game to release in the world
-                    </span>
-                </div>
-            </div>
-        </section>
-
-        <section class="section section-dark">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-label">All Titles</span>
-                    <h2 class="section-title">Our Full Library</h2>
-                </div>
-
-                <div class="filter-tabs">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="horror">Horror</button>
-                    <button class="filter-btn" data-filter="hangout">Hangout</button>
-                </div>
-
-                <div class="games-grid" id="games-grid">
-
-                    <div class="game-card reveal" data-genre="horror">
-                        <div class="game-card-img" style="--card-img: url('images/Flunklug.webp')">
-                            <span class="game-tag">Co-op Horror, Heist</span>
-                            <span class="status-badge status-live">Out Now</span>
-                        </div>
-                        <div class="game-card-body">
-                            <h3>FLUNKLUG</h3>
-                            <h4>August 2026</h4>
-                            <p>Break into facilities, caverns and worse with friends, grab everything of value you can carry, and get out before the creatures catch you first. A fully physics-driven world where everything reacts, breaks and gets in the way while monsters chase you through the dark.</p>
-                            <p style="font-size:0.8rem;margin-bottom:14px;"><a href="https://flunklug.com" style="color:var(--accent);">flunklug.com ↗</a></p>
-                            <div class="game-card-footer">
-                                <span class="game-platform">Quest 2 - Quest 3 - Quest 3S</span>
-                                <div style="display:flex;gap:8px;">
-                                    <a href="https://www.meta.com/en-gb/experiences/flunklug/996016406703860/" class="btn btn-sm">View</a>
-                                    <a href="/flunklug" class="btn btn-sm">Details</a>
-                                </div>
-                            </div>
-                        </div>
+            </article>
+            <article class="game fear-massive">
+                <figure class="game-art">
+                    <img src="/images/IntroImage.jpg" alt="A frightened monkey crawls through a cave while a red-eyed creature looms behind it" width="1280" height="720" loading="lazy">
+                </figure>
+                <div>
+                    <h2>Fear Massive</h2>
+                    <p>Fear Massive blends horror with high-energy fun. Navigate dark, treacherous terrain while creatures hunt you, using the playful movement you already know.</p>
+                    <p>It's the game that started the studio: its dev logs built the community that every later game grew from.</p>
+                    <p class="game-meta">Horror adventure. Released September 2024.</p>
+                    <div class="btns">
+                        <a class="btn btn-solid" href="https://www.meta.com/en-gb/experiences/fear-massive/7140885302658491/">Get it on Meta Quest</a>
                     </div>
-
-                    <div class="game-card reveal" data-genre="horror">
-                        <div class="game-card-img" style="--card-img: url('images/FM_HeroBannerBlank.png')">
-                            <span class="game-tag">Horror, Adventure</span>
-                        </div>
-                        <div class="game-card-body">
-                            <h3>FEAR MASSIVE</h3>
-                            <h4>September 2024</h4>
-                            <p>Fear Massive is an exhilarating game, blending horror elements with high-energy fun. In this game, players take on the dark, eerie environment, where they must navigate treacherous terrain while being hunted by creatures. The combination of the familiar, playful movement mechanics creates a uniquely thrilling experience.</p>
-                            <div class="game-card-footer">
-                                <span class="game-platform">Quest 2 - Quest 3 - Quest 3S</span>
-                                <a href="https://www.meta.com/en-gb/experiences/fear-massive/7140885302658491/" class="btn btn-sm">View</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="game-card reveal" data-genre="hangout">
-                        <div class="game-card-img" style="--card-img: url('images/Ma_CoverImage.png')">
-                            <span class="game-tag">Hangout, Pvp</span>
-                        </div>
-                        <div class="game-card-body">
-                            <h3>MARMO</h3>
-                            <h4>December 2025</h4>
-                            <p>Marmo is a VR playground built to capture the energetic style of 2023 fan-made experiences. Movement is fully physical with swinging your arms, giving the freedom to explore the game.</p>
-                            <p style="font-size:0.8rem;margin-bottom:14px;"><a href="https://marmovr.com" style="color:var(--accent);">marmovr.com ↗</a></p>
-                            <div class="game-card-footer">
-                                <span class="game-platform">Quest 2 - Quest 3 - Quest 3S</span>
-                                <div style="display:flex;gap:8px;">
-                                    <a href="https://www.meta.com/en-gb/experiences/marmo/24881288181514277/" class="btn btn-sm">View</a>
-                                    <a href="https://marmovr.com" class="btn btn-sm">Website</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
                 </div>
+            </article>
+            <article class="game marmo">
+                <figure class="game-art">
+                    <img src="/images/Ma_CoverImage.png" alt="Marmo key art: a blue monkey in a hard hat beside the Marmo logo in a sunny playground" width="1280" height="720" loading="lazy">
+                </figure>
+                <div>
+                    <h2>Marmo</h2>
+                    <p>Marmo is a VR playground built to capture the energetic style of 2023 fan-made experiences. Movement is fully physical: swing your arms to explore.</p>
+                    <p>Marmo was developed with Lucid and no longer receives updates, but it's still available to play.</p>
+                    <p class="game-meta">Hangout and PvP. Released December 2025.</p>
+                    <div class="btns">
+                        <a class="btn btn-solid" href="https://www.meta.com/en-gb/experiences/marmo/24881288181514277/">Get it on Meta Quest</a>
+                    </div>
+                </div>
+            </article>
             </div>
         </section>
 
         <section class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-label">In Development</span>
-                    <h2 class="section-title">Coming Soon</h2>
-                </div>
-                <div class="coming-soon-grid">
-
-                    <div class="coming-soon-card reveal">
-                        <div class="coming-soon-img no-art">
-                            <div class="coming-soon-badge">Coming Soon</div>
-                        </div>
-                        <div class="coming-soon-body">
-                            <h3>? ? ?</h3>
-                            <p>A teaser for what's next from Screen VR Studios. Projects are actively being developed, and we never know what may come of it - keep your eyes peeled for when a new project is announced!</p>
-                            <span class="release-eta">Expected 2027</span>
-                            <div style="margin-top:16px;">
-                                <a href="https://discord.gg/YQxSgAFdZA" class="btn btn-sm">Join the Discord</a>
-                            </div>
-                        </div>
+            <div class="wrap">
+                <div class="next">
+                    <div>
+                        <h2>Something new is in the works</h2>
+                        <p>Our next game is in development for 2027. The Discord hears about it first.</p>
                     </div>
-
+                    <div class="btns"><a class="btn btn-solid" href="https://discord.gg/YQxSgAFdZA">Join the Discord</a></div>
                 </div>
             </div>
         </section>
-
     </main>
 
     <footer class="site-footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <img src="logo.png" alt="Screen VR Studios" class="footer-logo">
-                    <p>Pushing the boundaries of virtual reality - experiences for the community.</p>
-                    <div class="social-links">
-                        <a href="https://www.tiktok.com/@screenvrstudios" class="social-link" title="Screen VR Studios on TikTok" aria-label="Screen VR Studios on TikTok">TK</a>
-                        <a href="https://www.tiktok.com/@flunklug" class="social-link" title="Flunklug on TikTok" aria-label="Flunklug on TikTok">FK</a>
-                        <a href="https://www.youtube.com/@ScreenVR" class="social-link" title="YouTube" aria-label="YouTube">YT</a>
-                        <a href="https://discord.gg/YQxSgAFdZA" class="social-link" title="Discord" aria-label="Discord">DC</a>
-                    </div>
-                </div>
-                <div class="footer-links">
-                    <h4>Navigation</h4>
-                    <ul>
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/games">Games</a></li>
-                        <li><a href="/flunklug">Flunklug</a></li>
-                        <li><a href="/about">About Us</a></li>
-                        <li><a href="/contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Games</h4>
-                    <ul>
-                        <li><a href="/flunklug">FLUNKLUG</a></li>
-                        <li><a href="https://www.meta.com/en-gb/experiences/fear-massive/7140885302658491/">FEAR MASSIVE</a></li>
-                        <li><a href="https://www.meta.com/en-gb/experiences/marmo/24881288181514277/">MARMO</a></li>
-                        <li><a href="https://flunklug.com">flunklug.com</a></li>
-                        <li><a href="https://marmovr.com">marmovr.com</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="mailto:screenvrstudios@gmail.com">screenvrstudios@gmail.com</a></li>
-                        <li><a href="/contact">Send a Message</a></li>
-                    </ul>
-                </div>
+        <div class="wrap footer-inner">
+            <div>
+                <a class="brand" href="/"><img src="/images/logo-160.png" alt="" width="40" height="40"><span>Screen VR Studios</span></a>
+                <p>Arm-swing VR games for Meta Quest, made in England.</p>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; <span id="footer-year"></span> SCREEN VR STUDIOS LTD. All rights reserved. &nbsp;·&nbsp; <a href="/privacy-policy">Privacy Policy</a></p>
+            <div>
+                <h2>Games</h2>
+                <ul>
+                    <li><a href="/flunklug">Flunklug</a></li>
+                    <li><a href="https://www.meta.com/en-gb/experiences/fear-massive/7140885302658491/">Fear Massive</a></li>
+                    <li><a href="https://www.meta.com/en-gb/experiences/marmo/24881288181514277/">Marmo</a></li>
+                </ul>
             </div>
+            <div>
+                <h2>Studio</h2>
+                <ul>
+                    <li><a href="/about">About us</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                    <li><a href="/privacy-policy">Privacy policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Follow</h2>
+                <ul>
+                    <li><a href="https://www.tiktok.com/@screenvrstudios">TikTok</a></li>
+                    <li><a href="https://www.tiktok.com/@flunklug">Flunklug on TikTok</a></li>
+                    <li><a href="https://www.youtube.com/@ScreenVR">YouTube</a></li>
+                    <li><a href="https://discord.gg/YQxSgAFdZA">Discord</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="wrap footer-base">
+            <p>&copy; <span id="year">2026</span> Screen VR Studios Ltd</p>
+            <a href="mailto:screenvrstudios@gmail.com">screenvrstudios@gmail.com</a>
         </div>
     </footer>
 
-    <script src="main.js"></script>
+    <script src="/main.js" defer></script>
 </body>
 </html>
